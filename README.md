@@ -3,7 +3,7 @@
 ## 🌙 About Me
 
 - 🇺🇦 I'm a web developer from Ukraine. I build web apps and focus on making them easy to use.
-- 🔭 Right now, I'm working on [**MojaManga**](https://github.com/darmovys/mojamanga-website), a platform for reading manga and comics in Ukrainian.
+- 🔭 Right now, I'm working on [**MojaManga**](https://github.com/darmovys/mojamanga-showcase), a platform for reading manga and comics in Ukrainian.
 - 🧪 I enjoy exploring new technologies and turning ideas into real projects.
 - 🌱 I'm constantly learning full-stack development and getting better at it as I go.
 - 📚 Outside of coding, I read fiction and learn languages.
